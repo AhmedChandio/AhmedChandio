@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi there 👋, I'm Ahmed Chandio
 
-<!--
-**AhmedChandio/AhmedChandio** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science (Artificial Intelligence) Student at IBA Sukkur
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* 🤖 Passionate about Artificial Intelligence and Machine Learning
+* 💻 Working with Java, C++, and SQL
+* 🔐 Exploring Cybersecurity and Software Development
+* 📚 Dedicated to continuous learning and problem-solving
+* 🚀 Interested in Data Science and emerging technologies
+
+## Technologies & Tools
+
+* Java
+* C++
+* SQL
+* Git & GitHub
+
+## Currently Learning
+
+* Artificial Intelligence
+* Software Engineering
+* Database Systems
+* Cybersecurity Fundamentals
+
+## Goals
+
+* Build impactful AI-powered applications
+* Contribute to open-source projects
+* Strengthen my software development skills
+* Continuously grow as a developer and researcher
+
+> "Learning today, building tomorrow."
