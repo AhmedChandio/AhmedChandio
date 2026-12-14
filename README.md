@@ -16,6 +16,9 @@
 A Java Swing desktop application for managing student records and academic results — secure login, add and view students, enter marks, and automatic grade and pass/fail calculation, with data saved to files between sessions. Built with OOP concepts: inheritance, encapsulation, polymorphism, file handling, and exception handling.
 **Demo:** https://youtu.be/XdV8YwWmmlI
 
+### [Ticket Airport Management System](https://github.com/AhmedChandio/Ticket-Airport-Management-System)
+A Java console application for booking and cancelling flight tickets with seat allocation and waitlists, built to practise data structures: linked lists, BST, AVL tree, queues, priority queues, min heap, and sorting algorithms.
+
 ## Technologies & Tools
 
 * Java
