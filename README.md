@@ -1,4 +1,6 @@
-# Hi there 👋, I'm Ahmed Chandio
+# Ahmed Chandio — CS (AI) Student at IBA Sukkur, Pakistan
+
+Hi there 👋, I'm Ahmed Chandio, a Computer Science (Artificial Intelligence) student at Sukkur IBA University (IBA Sukkur), Pakistan. I build projects in Java, C++ and SQL, and I am exploring Artificial Intelligence, Cybersecurity, Software Engineering and Data Science.
 
 🎓 Computer Science (Artificial Intelligence) Student at IBA Sukkur
 
@@ -10,7 +12,7 @@
 * 📚 Dedicated to continuous learning and problem-solving
 * 🚀 Interested in Data Science and emerging technologies
 
-## Featured Project
+## Featured Projects
 
 ### [Student & Result Management System](https://github.com/AhmedChandio/OOP-Project)
 A Java Swing desktop application for managing student records and academic results — secure login, add and view students, enter marks, and automatic grade and pass/fail calculation, with data saved to files between sessions. Built with OOP concepts: inheritance, encapsulation, polymorphism, file handling, and exception handling.
