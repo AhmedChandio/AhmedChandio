@@ -42,4 +42,9 @@ A Java console application for booking and cancelling flight tickets with seat a
 * Strengthen my software development skills
 * Continuously grow as a developer and researcher
 
+## Connect with Me
+
+* LinkedIn: [Ahmed Chandio](https://www.linkedin.com/in/ahmed-chandio-675228391/)
+* GitHub: [AhmedChandio](https://github.com/AhmedChandio)
+
 > "Learning today, building tomorrow."
